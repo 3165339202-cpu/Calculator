@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>CalculatorForm</class>
+ <widget class="QWidget" name="CalculatorForm">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>609</width>
+    <height>560</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>420</width>
+    <height>560</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>16777215</width>
+    <height>16777215</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>简易计算器</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#CalculatorForm {
+    background-color: #F4F7FB;
+}
+
+/* 顶部两个显示区域 */
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    color: #1E293B;
+    padding: 8px 12px;
+    font-family: &quot;Microsoft YaHei&quot;;
+}
+QWidget#CalculatorForm {
+    background-color: #F4F7FB;
+}
+
+/* 顶部表达式框 */
+QLineEdit#expressionDisplay {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    color: #7C8798;
+    padding: 8px 12px;
+    font-family: &quot;Microsoft YaHei&quot;;
+    font-size: 14px;
+}
+
+/* 下方结果显示框 */
+QLineEdit#display {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 12px;
+    color: #0F172A;
+    padding: 10px 12px;
+    font-family: &quot;Microsoft YaHei&quot;;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* 所有普通按键 */
+QPushButton {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    color: #334155;
+    font-family: &quot;Microsoft YaHei&quot;;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* 鼠标悬停 */
+QPushButton:hover {
+    background-color: #EFF6FF;
+    border-color: #93C5FD;
+}
+
+/* 鼠标按下 */
+QPushButton:pressed {
+    background-color: #DBEAFE;
+}
+
+/* 运算符和括号 */
+QPushButton#btnPlus,
+QPushButton#btnMinus,
+QPushButton#btnMul,
+QPushButton#btnDiv,
+QPushButton#btnLef,
+QPushButton#btnRig {
+    background-color: #EAF2FF;
+    border: 1px solid #BFDBFE;
+    color: #2563EB;
+}
+
+/* 等号 */
+QPushButton#btnEquals {
+    background-color: #2563EB;
+    border: none;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+QPushButton#btnEquals:hover {
+    background-color: #1D4ED8;
+}
+
+QPushButton#btnEquals:pressed {
+    background-color: #1E40AF;
+}
+
+/* 清空 */
+QPushButton#btnClear {
+    background-color: #FFF1F2;
+    border: 1px solid #FECDD3;
+    color: #E11D48;
+}
+
+/* 退格 */
+QPushButton#btnBackspace {
+    background-color: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    color: #475569;
+}
+
+QLineEdit#expressionDisplay {
+    color: #7C8798;
+    font-size: 14px;
+    min-height: 30px;
+}
+
+QLineEdit#display {
+    color: #0F172A;
+    font-size: 28px;
+    font-weight: 700;
+    min-height: 56px;
+}
+
+/* 所有普通按钮 */
+QPushButton {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    color: #334155;
+    min-height: 46px;
+    font-family: &quot;Microsoft YaHei&quot;;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* 鼠标放到按钮上时 */
+QPushButton:hover {
+    background-color: #EFF6FF;
+    border-color: #93C5FD;
+}
+
+/* 鼠标按下时 */
+QPushButton:pressed {
+    background-color: #DBEAFE;
+}
+
+/* 运算符和括号按钮 */
+QPushButton#btnPlus,
+QPushButton#btnMinus,
+QPushButton#btnMul,
+QPushButton#btnDiv,
+QPushButton#btnLef,
+QPushButton#btnRig {
+    background-color: #EAF2FF;
+    border: 1px solid #BFDBFE;
+    color: #2563EB;
+}
+
+/* 等号按钮 */
+QPushButton#btnEquals {
+    background-color: #2563EB;
+    border: none;
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+QPushButton#btnEquals:hover {
+    background-color: #1D4ED8;
+}
+
+QPushButton#btnEquals:pressed {
+    background-color: #1E40AF;
+}
+
+/* 清空按钮 */
+QPushButton#btnClear {
+    background-color: #FFF1F2;
+    border: 1px solid #FECDD3;
+    color: #E11D48;
+}
+
+/* 退格按钮 */
+QPushButton#btnBackspace {
+    background-color: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    color: #475569;
+}</string>
+  </property>
+  <widget class="QWidget" name="">
+   <property name="geometry">
+    <rect>
+     <x>9</x>
+     <y>13</y>
+     <width>581</width>
+     <height>531</height>
+    </rect>
+   </property>
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLineEdit" name="expressionDisplay">
+      <property name="minimumSize">
+       <size>
+        <width>489</width>
+        <height>48</height>
+       </size>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+      <property name="placeholderText">
+       <string>请输入表达式</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLineEdit" name="display">
+      <property name="minimumSize">
+       <size>
+        <width>488</width>
+        <height>78</height>
+       </size>
+      </property>
+      <property name="text">
+       <string>0</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="0" column="0">
+       <widget class="QPushButton" name="btn7">
+        <property name="text">
+         <string>7</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QPushButton" name="btn8">
+        <property name="text">
+         <string>8</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="2">
+       <widget class="QPushButton" name="btn9">
+        <property name="text">
+         <string>9</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="3">
+       <widget class="QPushButton" name="btnDiv">
+        <property name="text">
+         <string>÷</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QPushButton" name="btn4">
+        <property name="text">
+         <string>4</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QPushButton" name="btn5">
+        <property name="text">
+         <string>5</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="2">
+       <widget class="QPushButton" name="btn6">
+        <property name="text">
+         <string>6</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="3">
+       <widget class="QPushButton" name="btnMul">
+        <property name="text">
+         <string>×</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QPushButton" name="btn1">
+        <property name="text">
+         <string>1</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QPushButton" name="btn2">
+        <property name="text">
+         <string>2</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="2">
+       <widget class="QPushButton" name="btn3">
+        <property name="text">
+         <string>3</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="3">
+       <widget class="QPushButton" name="btnMinus">
+        <property name="text">
+         <string>-</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QPushButton" name="btn0">
+        <property name="text">
+         <string>0</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QPushButton" name="btnDot">
+        <property name="text">
+         <string>.</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="2">
+       <widget class="QPushButton" name="btnEquals">
+        <property name="text">
+         <string>=</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="3">
+       <widget class="QPushButton" name="btnPlus">
+        <property name="text">
+         <string>+</string>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="0">
+       <widget class="QPushButton" name="btnLef">
+        <property name="text">
+         <string>(</string>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="1">
+       <widget class="QPushButton" name="btnRig">
+        <property name="text">
+         <string>)</string>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="2">
+       <widget class="QPushButton" name="btnClear">
+        <property name="text">
+         <string>C</string>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="3">
+       <widget class="QPushButton" name="btnBackspace">
+        <property name="text">
+         <string>⌫</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
